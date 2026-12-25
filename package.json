@@ -1,0 +1,2 @@
+{"description":"Minimal zero-dependency VLESS-over-WebSocket server for single-port Node.js hosting panels","engines":{"node":">=16"},"license":"MIT","main":"index.js","name":"vless-ws-server","scripts":{"start":"node index.js"},"version":"1.0.0"}
+
